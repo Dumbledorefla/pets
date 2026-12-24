@@ -1,6 +1,6 @@
 # Pets
 
-Três jogos rápidos para quem tem cachorro.
+Escolha um: cada jogo leva cerca de um minuto.
 
 - [Você fala cachorrês?](https://dumbledorefla.github.io/pets/cachorres/)
 - [Ensine o Caramelo a sentar](https://dumbledorefla.github.io/pets/caramelo/)
